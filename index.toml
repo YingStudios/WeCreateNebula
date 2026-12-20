@@ -2197,7 +2197,7 @@ metafile = true
 
   [[files]]
   file = "mods/wcsmpcosmetics.pw.toml"
-  hash = "55e9ec1a66fa6742db2497a9a2e3ed2c3ae318edcb07d2c10337d1ef4ef1f46b"
+  hash = "2b6580e76630edc50f33925ea1b09ab7b84aae590ceefd8f2418e7500d18bbe9"
   metafile = true
 
 [[files]]
