@@ -6,9 +6,9 @@ side = "client"
 hash-format = "sha1"
 hash = "9bc93062017c0696d95984470f62e847c28e8b97"
 mode = "url"
-url = "https://github.com/yangkerrrr/WCSMPCosmetics/releases/download/v0.2.1/wcsmpcompanions-0.2.1.jar"
+url = "https://github.com/yangkerrrr/WCSMPCompanions/releases/download/v0.2.1/wcsmpcompanions-0.2.1.jar"
 
 [update.github]
-project = "yangkerrrr/WCSMPCosmetics"
+project = "yangkerrrr/WCSMPCompanions"
 tag = "v0.2.1"
 asset = "wcsmpcompanions-0.2.1.jar"
