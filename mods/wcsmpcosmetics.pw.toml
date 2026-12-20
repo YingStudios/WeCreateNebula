@@ -1,0 +1,14 @@
+name = "WCSMP Cosmetics"
+filename = "wcsmpcosmetics-0.1.0.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "ea6afe5037fd4480e90c4900c8582a567be7a511"
+mode = "url"
+url = "https://github.com/yangkerrrr/WCSMPCosmetics/releases/download/v0.1.0/wcsmpcosmetics-0.1.0.jar"
+
+[update.github]
+project = "yangkerrrr/WCSMPCosmetics"
+tag = "v0.1.0"
+asset = "wcsmpcosmetics-0.1.0.jar"

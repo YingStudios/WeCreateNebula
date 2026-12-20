@@ -2195,6 +2195,11 @@ file = "mods/skinsandcapes-mc1-21-1-1-0-0.pw.toml"
 hash = "b67f6cb7fa5bea0220ff527348843b36df42b36fbc51c177131ff224d34cf2dc"
 metafile = true
 
+  [[files]]
+  file = "mods/wcsmpcosmetics.pw.toml"
+  hash = "5d3579c81c8fd63e19f4f893677ccc22dfdfb87fb0989703c18c5321c520e368"
+  metafile = true
+
 [[files]]
 file = "mods/smoothchunk-1-21-4-1.pw.toml"
 hash = "762fd90901bf09e63b0e50e915c59c6710b83e0547626cb1015ae441e09fbd64"
