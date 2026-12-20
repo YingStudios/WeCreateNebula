@@ -5,16 +5,20 @@ file = "SkinsAndCapes/cache/68/68d5007f4de7e013e982b642dd9788424683eb75"
 hash = "a261a9c6d5816ba15d0d080361c081937773ae553c0ef18e204014900c3d63a7"
 
 [[files]]
+file = "SkinsAndCapes/cache/9e/9e67e29ad93f7d5f7bd8ee020507b1cdc9710c51"
+hash = "a261a9c6d5816ba15d0d080361c081937773ae553c0ef18e204014900c3d63a7"
+
+[[files]]
 file = "SkinsAndCapes/cache/ac/acbbf9c8557e57f6f9104c383e658fee34e689ba"
 hash = "7d4ac2810d95ee11518d4166431febf55f0efb42dd6869194ef97d97a0e35b3e"
 
 [[files]]
-file = "XaeroWaypoints_BACKUP240807/New World/config.txt"
-hash = "59f7d70934afdbc8127f579df72980726384fb8b7b7ea9f0705fb9aaf7cb6cbc"
+file = "SkinsAndCapes/cache/e2/e2304877d33ffa853fd37e1bc4b97030e6113ec2"
+hash = "7d4ac2810d95ee11518d4166431febf55f0efb42dd6869194ef97d97a0e35b3e"
 
 [[files]]
 file = "command_history.txt"
-hash = "5670c5d48695e66761a94a9e8a026d3d2e284a2b61738e2e882f4e9d8b802c0b"
+hash = "2f8c8e4b90b44de6a0eae671e7d0dad49236f0eea7d9fb9aaae4a7e96626fab4"
 
 [[files]]
 file = "config/CSC/CSC_Warn.log"
@@ -22,11 +26,11 @@ hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
 file = "config/CSC/Data/variables.data"
-hash = "69986b1ef16485428809b921002a5487c0870be5f14af573fd1858cf3568a03d"
+hash = "8ffaf62ac7592564a9cb018e01ad31a9fdc5365904eb0fc3d7cc6eb7fb6397f7"
 
 [[files]]
 file = "config/CSC/Log/CSC_Record.log"
-hash = "0a92f9444eeef6eb14755bca1fe6b4cb7d592029bae996b86b03c64e3038126c"
+hash = "3fe29ec45da39403b18cb342162a4e64a2cf0461e4e32febd9f5293daaa99bb4"
 
 [[files]]
 file = "config/CSC/config.toml"
@@ -434,7 +438,7 @@ hash = "a5ba22e63061c1fb67f0f895f17681351eaeccc225faef966c29ee630593275e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "cd1a50c1f5613ede09e56f056823b11a52c25c6ef0a427c438dd35a745d12f30"
+hash = "ade811f13568d4554ba9c37dff99e9aeeb697a5279c44d1a4671e93c111d3dd1"
 
 [[files]]
 file = "config/fancymenu/assets/1-a9fd5819.png"
@@ -678,7 +682,7 @@ hash = "9c78d2d76d4584cac2d96290730cee0cfa3d955955ee787b780a8cc693b6e5ed"
 
 [[files]]
 file = "config/fancymenu/customization/spiffy_overlay_layout.txt"
-hash = "6dc6b0db06494516d1ac25d670a9028abb220bc7c38d659f0de7ed0f9865966f"
+hash = "8eee714fc5a6e24e7245ca37291c1282772ce402b274dfc111f960c695971b15"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
@@ -686,7 +690,7 @@ hash = "65e7fe5bc051994ecd7456b64fb4597ccf11b245df0e4e83bb20650e1dc34d93"
 
 [[files]]
 file = "config/fancymenu/customization/wcdebug_layout.txt"
-hash = "a67368216db8dd4c40367927d7b98089fc5d7e85acb9a2405da34caa40da5ace"
+hash = "5a2bfd57c3b2b63db32ede9e7666bc769c3d53bc7544331cc22b450164a7c8f8"
 
 [[files]]
 file = "config/fancymenu/customization/wcmenu_layout.txt"
@@ -718,7 +722,7 @@ hash = "659db6206a8683717f381bfeb53d62317dd48936723908925285a3f187e7abc7"
 
 [[files]]
 file = "config/fancymenu/options.txt"
-hash = "01269cc5ad090dee578b4ccdb84df605e369115d77e6d319627087ca35b12741"
+hash = "551155952242f1ebb8c81a4c6be6a2e4853640fb50bd6c1f51a2c6a8d613f359"
 
 [[files]]
 file = "config/fancymenu/panoramas/myine/panorama/2025-06-20_12.57.54.png"
@@ -790,7 +794,7 @@ hash = "442d3c73c8d0c64a2445ef0c31b618db0034a2f452bf15751ec337287f34ef0c"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "3ac06492ab06c4b3c97c16aa69ac8c03cf85e7363727118390c630a72b4fd46a"
+hash = "317d405f4a5b0df08c8e25fffb7c16ff5abe5e6331096941d32ee084984da73b"
 
 [[files]]
 file = "config/ftbchunks-world.snbt"
@@ -1126,7 +1130,7 @@ hash = "12773635f8ee3dc52dcb5cb0a627d339eddedca81a3c766500c8d84dab6bb2da"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "e5f98b3a50a848eb632e6cb4eca891da8f11843ef3f173cb2f79bfa0517480ef"
+hash = "561b52c2c8f5f0d827a94c7171a9040387b2fd36722ebd431283250aa69fe2ed"
 
 [[files]]
 file = "config/pantographsandwires-client.toml"
@@ -1222,7 +1226,7 @@ hash = "6938dedbced0a6bb0ef345264f8df432b6db8b759f6614b32bae655ca72e131d"
 
 [[files]]
 file = "config/skinsandcapes.json"
-hash = "e0f14a99a6a9e502ddb3d0df2cc5c72e855be6374d36acfeca8e317a1b506658"
+hash = "6956f31f60fa8272c70796654d9eb307fd27144efc4a6d53758cf1bde0259e30"
 
 [[files]]
 file = "config/smoothchunk.json"
@@ -1246,7 +1250,7 @@ hash = "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
 
 [[files]]
 file = "config/sodium-options.json"
-hash = "704c125d16c035cfe208330d81a25e0badb2da0c7cb3b6a7020319e006c251c5"
+hash = "e79231e25d76372909cffdabeea41cd5776fe991b0994adc713ef2eb4ee979d0"
 
 [[files]]
 file = "config/sodiumdynamiclights-client.toml"
@@ -1357,6 +1361,66 @@ file = "config/waystones-common.toml"
 hash = "f72833762e4fc48b59d0071a6aedef1ec46b9e1c389ab9a524ea2d3158fd56f4"
 
 [[files]]
+file = "config/wcsmpcompanions/assets/wcsmpcompanions/animations/33474e3d-77ef-4e8e-b0d3-7f34ff12cfee.animation.json"
+hash = "3f32e2bd1fe17da2722c4be75c009463dca0e132f09b8cc655d2ca1ae84c985b"
+
+[[files]]
+file = "config/wcsmpcompanions/assets/wcsmpcompanions/animations/7982fdea-6da7-49be-9e50-b7f290d0167b.animation.json"
+hash = "39f5ebd36efa9f96e5b10ee51807b74a5c71f4a3c256ff552ff8417daaf25b66"
+
+[[files]]
+file = "config/wcsmpcompanions/assets/wcsmpcompanions/geo/33474e3d-77ef-4e8e-b0d3-7f34ff12cfee.geo.json"
+hash = "2f4fb2085f9ab944475d83124cdf3a8bcc3604a14be6d7becc389f2a1970dd80"
+
+[[files]]
+file = "config/wcsmpcompanions/assets/wcsmpcompanions/geo/7982fdea-6da7-49be-9e50-b7f290d0167b.geo.json"
+hash = "3304e8f152fbe6a88d614fd9d7263752827fbd1aa3a3f86225e81c3579eda59d"
+
+[[files]]
+file = "config/wcsmpcompanions/assets/wcsmpcompanions/textures/33474e3d-77ef-4e8e-b0d3-7f34ff12cfee-0.png"
+hash = "67f3f447f3a8bba63835fa3a93fb9780a2512decae4227ce7c97f5aeff9adcc0"
+
+[[files]]
+file = "config/wcsmpcompanions/assets/wcsmpcompanions/textures/33474e3d-77ef-4e8e-b0d3-7f34ff12cfee-1.png"
+hash = "720ca9cdae84a82d996a1c77ed6bfd026dfd94d55e6624bd2c0def9aaa5ebcf3"
+
+[[files]]
+file = "config/wcsmpcompanions/assets/wcsmpcompanions/textures/33474e3d-77ef-4e8e-b0d3-7f34ff12cfee-2.png"
+hash = "4b7eecc13c74471a08f08edc43dfb171017b6ff9f4e5e122668bf91939f35d76"
+
+[[files]]
+file = "config/wcsmpcompanions/assets/wcsmpcompanions/textures/33474e3d-77ef-4e8e-b0d3-7f34ff12cfee-3.png"
+hash = "ca68fc5617ec044dd2f125a309213fd2b4e4130bffe3c8d85ccd5e6c84768779"
+
+[[files]]
+file = "config/wcsmpcompanions/assets/wcsmpcompanions/textures/33474e3d-77ef-4e8e-b0d3-7f34ff12cfee-4.png"
+hash = "37f15beef758a50603b82ca4accb76a5ac253eb950cd6bb893cd5cc2c6a637d6"
+
+[[files]]
+file = "config/wcsmpcompanions/assets/wcsmpcompanions/textures/7982fdea-6da7-49be-9e50-b7f290d0167b-0.png"
+hash = "679cb9e04ae31f646a50054121c1607d71dbd56d24af0e4ebd3903ee4e9b07dc"
+
+[[files]]
+file = "config/wcsmpcompanions/assets/wcsmpcompanions/textures/7982fdea-6da7-49be-9e50-b7f290d0167b-1.png"
+hash = "9e4e1ae27b4cdca44c42d1b9df452b8143d08267cc9713cb7a42d8eef1a3c527"
+
+[[files]]
+file = "config/wcsmpcompanions/assets/wcsmpcompanions/textures/7982fdea-6da7-49be-9e50-b7f290d0167b-2.png"
+hash = "002941b13c9d985d9c61ea5efdfa81711c5d8f3dad4a852b183ffd06a472dd72"
+
+[[files]]
+file = "config/wcsmpcompanions/assets/wcsmpcompanions/textures/7982fdea-6da7-49be-9e50-b7f290d0167b-3.png"
+hash = "b88f1475542eeeb32eef618dfdf09a4eb163517aa1f72592cef435aab7580ea9"
+
+[[files]]
+file = "config/wcsmpcompanions/assets/wcsmpcompanions/textures/7982fdea-6da7-49be-9e50-b7f290d0167b-4.png"
+hash = "e66c68fa778c14c5bc4297e4a000efc303ed4294cbdf62340977b7c109e37267"
+
+[[files]]
+file = "config/wcsmpcompanions/pack.mcmeta"
+hash = "91efd957dc3130021bb8e3d65a7601f8b74035b34b831ed1eaebec3e489d9b3f"
+
+[[files]]
 file = "config/wecreateaddons/podium_config.json"
 hash = "c038a2ce30e686aedb6488e53b71d92b78fdc072244f481a40b267d2535348ef"
 
@@ -1378,7 +1442,7 @@ hash = "9757a6208de6780c7d86d61a75e997848a30a7e759f5e2f3e29d08ab7aa6383f"
 
 [[files]]
 file = "config/worldedit/worldedit.properties"
-hash = "5298b912eb792c97e371a8a44674d954526f745b8690ac0e668c80a5c02ba5b5"
+hash = "835cf65729c77ce2501c0befd42c443d28bf3c923cae92348fb6c81227de264f"
 
 [[files]]
 file = "config/worldeditcui.config.json"
@@ -1493,8 +1557,12 @@ file = "downloads/log.json"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
-file = "dynamic-resource-pack-cache/hash.txt"
-hash = "4028b631bfef4db23bb34abaf3e7d855895c6c0cfb52be31ae19070e54dc8631"
+file = "emi.json"
+hash = "9ee817855af50951c218cc74b27d982b33fb7c8b8cf218cae82b406a4654f17a"
+
+[[files]]
+file = "fancymenu_data/action_favorites.json"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
 file = "fancymenu_data/buddy/buddy_leveling.json"
@@ -1502,7 +1570,7 @@ hash = "c79892b2e4d4e3d88bf708dd43000ede9759728a1f612d58acc26b7d984f8b50"
 
 [[files]]
 file = "fancymenu_data/buddy/buddy_save.json"
-hash = "d74482557019b18b065d916c6dc4eca0acd9e11ebee424538a40945e4828c6e3"
+hash = "14b900a311aae3fec7ee3aa4f5962ba527a90de558ef024f2e20f5026648e805"
 
 [[files]]
 file = "fancymenu_data/default_scale_set.fm"
@@ -1514,7 +1582,11 @@ hash = "203cf2e3b2b0da319a3049d11f5b812d65793eab265ae7205db277933798596b"
 
 [[files]]
 file = "fancymenu_data/last_world.fmdata"
-hash = "ed4a6c9dda7f5314278e93c24e69e93859d381b3848746aca61adacf50fc72a2"
+hash = "a1bb0fec93e00c7f32b86cb07926fc63c2ca671fa8803bb95d47ffcd4028b54a"
+
+[[files]]
+file = "hs_err_pid5240.log"
+hash = "653a98aa57e40e8ac1ba717ebd00aad070ad88245cf1a04dec714cf1d236a041"
 
 [[files]]
 file = "kubejs/README.txt"
@@ -1557,6 +1629,70 @@ file = "kubejs/startup_scripts/main.js"
 hash = "5c4659e7bb368960801ccfce24ac3493fa14aae88a7e17b2a9cdfe1931985ffe"
 
 [[files]]
+file = "local/ftbchunks/data/17d854af-ad35-4235-8421-801a169cc01c/biome_map.txt"
+hash = "5b959265e5518d44b8fe4cff4387dc6656f2cf013af620fa380874528c5f8953"
+
+[[files]]
+file = "local/ftbchunks/data/17d854af-ad35-4235-8421-801a169cc01c/block_map.txt"
+hash = "44269b2c7bdb77d27817b021e210be87d0f3e6f05509364518de02ae424500a9"
+
+[[files]]
+file = "local/ftbchunks/data/17d854af-ad35-4235-8421-801a169cc01c/dimensions.txt"
+hash = "1984e649050138dce002b0a4a5552a0f82897d6faf5a10ec86061369e3a29b6b"
+
+[[files]]
+file = "local/ftbchunks/data/17d854af-ad35-4235-8421-801a169cc01c/minecraft_overworld/0EA5F-0EA5D.zip"
+hash = "d973ebdc408693f0256027395de468dec1eed5c7d50fbfddfa5510632b9a5a98"
+
+[[files]]
+file = "local/ftbchunks/data/17d854af-ad35-4235-8421-801a169cc01c/minecraft_overworld/0EA5F-0EA5E.zip"
+hash = "fe64357f6dc3742f5f170873a7b45b7eb1ba69edf5ac9ac73d08ca3ed71affd2"
+
+[[files]]
+file = "local/ftbchunks/data/17d854af-ad35-4235-8421-801a169cc01c/minecraft_overworld/0EA5F-0EA5F.zip"
+hash = "3c60fdd10e44fc4a7d78ea0222d73a8531a924cba1afd0fdaa6f42b3eb458aad"
+
+[[files]]
+file = "local/ftbchunks/data/17d854af-ad35-4235-8421-801a169cc01c/minecraft_overworld/0EA5F-0EA60.zip"
+hash = "a4fe75cdad1d4514068b53aca7d486580af8aaf904daa24151ed8e381bb23254"
+
+[[files]]
+file = "local/ftbchunks/data/17d854af-ad35-4235-8421-801a169cc01c/minecraft_overworld/0EA60-0EA5C.zip"
+hash = "12dcfd3dd136a4f08db069affdf7faa4554de59aa7bb2488ffae36c1fed010d2"
+
+[[files]]
+file = "local/ftbchunks/data/17d854af-ad35-4235-8421-801a169cc01c/minecraft_overworld/0EA60-0EA5D.zip"
+hash = "816cfdc70aa8e1868b4fe3c17a94800010e058340b5dad32924e532c0f884f97"
+
+[[files]]
+file = "local/ftbchunks/data/17d854af-ad35-4235-8421-801a169cc01c/minecraft_overworld/0EA60-0EA5E.zip"
+hash = "0b318cf6dbd1943de99fd4a88b4e42545841df2b4a22c20cb08063aff181b449"
+
+[[files]]
+file = "local/ftbchunks/data/17d854af-ad35-4235-8421-801a169cc01c/minecraft_overworld/0EA60-0EA5F.zip"
+hash = "12f54bb0017f524ac14b88c6ef6b41ac28e30ff958b5954a34d867ef43c67f97"
+
+[[files]]
+file = "local/ftbchunks/data/17d854af-ad35-4235-8421-801a169cc01c/minecraft_overworld/0EA60-0EA60.zip"
+hash = "1f421fe28a15725fb7b0f02ba524eece80ad43d4b32079ea57ff5276dcf82c88"
+
+[[files]]
+file = "local/ftbchunks/data/17d854af-ad35-4235-8421-801a169cc01c/minecraft_overworld/0EA61-0EA5D.zip"
+hash = "07c49b00e4bb22d0417cad51e18c858ff91f97bcf81b8fdd91601ab7780f02c9"
+
+[[files]]
+file = "local/ftbchunks/data/17d854af-ad35-4235-8421-801a169cc01c/minecraft_overworld/0EA61-0EA60.zip"
+hash = "6f02ed7dcc2f9e080324fd605ded79741f46dc1df074b099cf06118ba8a69ecd"
+
+[[files]]
+file = "local/ftbchunks/data/17d854af-ad35-4235-8421-801a169cc01c/minecraft_overworld/dimension.regions"
+hash = "378ef5e4bab49bb8a7fdf50ebdc76cbde436e75538011897c15fe2ee424de1fb"
+
+[[files]]
+file = "local/ftbchunks/data/17d854af-ad35-4235-8421-801a169cc01c/minecraft_overworld/waypoints.json"
+hash = "8e2893a1f5ec8e5dedaf4ef5bbdd6867c71891d3f639eb4454fd24493016b571"
+
+[[files]]
 file = "local/ftbchunks/data/d533e0a3-81de-4887-8617-2b7dab1baf06/biome_map.txt"
 hash = "73354ddc3f24cd7cc5405c7350954c99ec592029398a1bedf3f33837a57abc39"
 
@@ -1595,6 +1731,86 @@ hash = "8e2893a1f5ec8e5dedaf4ef5bbdd6867c71891d3f639eb4454fd24493016b571"
 [[files]]
 file = "local/kubejs/dev.json"
 hash = "b828abc7e7eb696368c69f7e30226730dd0ef693492f0437ce0499cd13422e30"
+
+[[files]]
+file = "logs/2026-12-19-6.log.gz"
+hash = "3f91f1a1c1fa3a34976db5d2fd0f560a3bb5cfdb0d2b9033f7bd975c3ab74536"
+
+[[files]]
+file = "logs/2026-12-20-1.log.gz"
+hash = "730921e21017a4a95b2f693b3bfe4dd01988ba481fbb32a85cc695d3234eee5a"
+
+[[files]]
+file = "logs/2026-12-20-2.log.gz"
+hash = "73840269c215a3e1e79575035a15a8d8700feb16b8203a4330842b38c5a588e2"
+
+[[files]]
+file = "logs/2026-12-20-3.log.gz"
+hash = "1fdf17d8611c3fb274fc902eb5439d3784e1d38df5bd83091efeac361be1479f"
+
+[[files]]
+file = "logs/2026-12-20-4.log.gz"
+hash = "98d6860695a900ad9032fd3e7c5c6df122df5554fa80f5cf112fff4ffd86ae7a"
+
+[[files]]
+file = "logs/2026-12-20-5.log.gz"
+hash = "e92c524992c3d7295762c941d58ec7379211ccc15272cfb4e3a5c233327dec7d"
+
+[[files]]
+file = "logs/2026-12-20-6.log.gz"
+hash = "e0da665647e8bab8e6b03028b9a8e55eae18f13fee9c095c5e60ffcf32fb8728"
+
+[[files]]
+file = "logs/2026-12-20-7.log.gz"
+hash = "6f99cb4c50d4618be045b9a1e1e85d65d6d7f9b0d5754098e45e8c76d14175ba"
+
+[[files]]
+file = "logs/almostunified/almostunified.log"
+hash = "ac87cff31a3d7ed638f3c306e5a46cddadef8160c8dcb57af47000f446c47ba9"
+
+[[files]]
+file = "logs/debug-1.log.gz"
+hash = "47840150c23956ef6b8689f084e74613c6c79d838215e02f2a4c0df5c246f1a3"
+
+[[files]]
+file = "logs/debug-2.log.gz"
+hash = "a663df220ba08b9cde7cdc7995a0a348b7a6aeab14a9a3b8838ad9d45e083c54"
+
+[[files]]
+file = "logs/debug-3.log.gz"
+hash = "e79880f890b66903b558dbe8ba36578f3712885b949b85ffefb4e8a93f4a421d"
+
+[[files]]
+file = "logs/debug-4.log.gz"
+hash = "bc21088741afed0ed5c0d455572b9a7b2d6bc974ed788121abb15b58861e8dfe"
+
+[[files]]
+file = "logs/debug-5.log.gz"
+hash = "b6981d946f5bca193d57becb81b39938030f90b0616bfed7bb09597b8758429c"
+
+[[files]]
+file = "logs/debug.log"
+hash = "70d321cc2d3b199722184e61c0491646f657a4ffd671dc97a2b6ec6fd34382ef"
+
+[[files]]
+file = "logs/game_output.log"
+hash = "eddccdac24a2fd11efac70e2fb518375ac614940a808e7ba065afabf715892df"
+
+[[files]]
+file = "logs/kubejs/client.log"
+hash = "aff9a8b2e0fe8d19470bb3e7561e5841d7838283c5e37c68165c7cf1ebe362af"
+
+[[files]]
+file = "logs/kubejs/server.log"
+hash = "d8a4ac67c939571acf3f8e7088aa1ff4316166273f714a27358647c43cefed9b"
+
+[[files]]
+file = "logs/kubejs/startup.log"
+hash = "689a8d023c54a7636e9c16080605aea95237aa36c551de881bc71c52b25c8461"
+
+[[files]]
+file = "logs/latest.log"
+hash = "9924b50235e313554536a99f930ea93aee7dd2a2b52d8971e6b9aba4208c3a1c"
 
 [[files]]
 file = "mods/almostunified-neoforge-1-21-1-1-4-1.pw.toml"
@@ -2002,6 +2218,11 @@ hash = "56d8fa5a0fd220760ad69d4c4327606588250d4fc1a60ae94daddfecb1a1c827"
 metafile = true
 
 [[files]]
+file = "mods/geckolib-neoforge-1-21-1-4-9-6.pw.toml"
+hash = "b79d334c6c8c0710e2ba287881e0adb47090f382484d1423823dcd54646d540e"
+metafile = true
+
+[[files]]
 file = "mods/gjeb-neoforge-1-21-1-1-3-0-40.pw.toml"
 hash = "4646f0e1be406b8b429f25b260d81dba440651590759209c7c3710dd560de11b"
 metafile = true
@@ -2195,11 +2416,6 @@ file = "mods/skinsandcapes-mc1-21-1-1-0-0.pw.toml"
 hash = "b67f6cb7fa5bea0220ff527348843b36df42b36fbc51c177131ff224d34cf2dc"
 metafile = true
 
-  [[files]]
-  file = "mods/wcsmpcosmetics.pw.toml"
-  hash = "4832f5889fc436c30305f7c5287e62e922040d31feacc4edbae0c8edfb096b88"
-  metafile = true
-
 [[files]]
 file = "mods/smoothchunk-1-21-4-1.pw.toml"
 hash = "762fd90901bf09e63b0e50e915c59c6710b83e0547626cb1015ae441e09fbd64"
@@ -2305,7 +2521,11 @@ metafile = true
 
 [[files]]
 file = "mods/wcsmpauth-0.1.0.jar"
-hash = "d83f8f1830e30ef4fe09d83f128587769276c5e640876290343223b7a271960d"
+hash = "b8b844bf75cbacfa6f0a487f9f8c6c29ac39ed9ed0866d92129379e69c8326d7"
+
+[[files]]
+file = "mods/wcsmpcompanions-0.2.7.jar"
+hash = "5c3891bff58dd3490297cb31ec06107ebe19680e249d6d0f47e1197906c7e542"
 
 [[files]]
 file = "mods/we-create-core-1-0-0-neoforge-1-21-1.pw.toml"
@@ -2339,11 +2559,15 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "7dddf706a596f136423b491670c3683ff5f64285bd01249129a9cdd3f0ceeaed"
+hash = "9bf0267ab292a5baa5e2962429afd62f838c6f72e70068bf1bbb4be8d07f1b65"
 
 [[files]]
 file = "ponders_watched.json"
 hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+
+[[files]]
+file = "replay_pid5240.log"
+hash = "f7bb1dcdb86ae93305df1826f0b46f4bc0a824f654ed40ef63a40fc4c231c940"
 
 [[files]]
 file = "resourcepacks/YingNetworkTM.zip"
@@ -2396,11 +2620,19 @@ metafile = true
 
 [[files]]
 file = "servers.dat"
+hash = "2342b9416ea7fe10c309df09b1dbd211216810ad266fa1c040e0e7b5d9fa6f20"
+
+[[files]]
+file = "servers.dat_old"
 hash = "cf3e7728ff19e2b8f5e03bdfce38c71955ad1e0ff347f13d84d1ceaabe335212"
 
 [[files]]
+file = "servers.essential.dat"
+hash = "2342b9416ea7fe10c309df09b1dbd211216810ad266fa1c040e0e7b5d9fa6f20"
+
+[[files]]
 file = "usercache.json"
-hash = "33780984f14a7fe8cb6dc516a6bee06ec8ac127451ecb5b99e2db3af049557c6"
+hash = "211753a3ca10aeb855175be2ab400c66b79d5d6b77e0962e22e64883c45e4891"
 
 [[files]]
 file = "usernamecache.json"
@@ -2411,8 +2643,176 @@ file = "wad.cpmproject"
 hash = "5baf6cb9b982722f939233c9c83f6376503946c5a17f991f07f64d660c0e0e78"
 
 [[files]]
+file = "xaero/minimap/New World (1)/config.txt"
+hash = "59f7d70934afdbc8127f579df72980726384fb8b7b7ea9f0705fb9aaf7cb6cbc"
+
+[[files]]
 file = "xaero/minimap/New World/config.txt"
 hash = "59f7d70934afdbc8127f579df72980726384fb8b7b7ea9f0705fb9aaf7cb6cbc"
+
+[[files]]
+file = "xaero/world-map/New World (1)/null/cache_1/-1_-1.xwmc"
+hash = "3e463007702fcce385d1a90062627333945b67a222a2ae1e8254d9a7e5da7994"
+
+[[files]]
+file = "xaero/world-map/New World (1)/null/cache_1/-1_-2.xwmc"
+hash = "ed885f76e60dd7da96f0894093a1c09268e6bf98c3bf311abaa4c1c242991235"
+
+[[files]]
+file = "xaero/world-map/New World (1)/null/cache_1/-1_-3.xwmc"
+hash = "f95521848ddb266416e51cb57b58e32ab2769f4a4f8ca1b7ceee5ab644d046fc"
+
+[[files]]
+file = "xaero/world-map/New World (1)/null/cache_1/-1_0.xwmc"
+hash = "7e2bf147e1bf7ecfb3fd008450672f6eacec1f84b8d207a8d84d5170183b5737"
+
+[[files]]
+file = "xaero/world-map/New World (1)/null/cache_1/0_-1.xwmc"
+hash = "9543969e6e64af7230c3eb66b12f2f9df664801c9fdcfaf66fdb735a2b127bb2"
+
+[[files]]
+file = "xaero/world-map/New World (1)/null/cache_1/0_-2.xwmc"
+hash = "c9fd6b9085b7a04d887b42b49d54d74165a363160ec3c94743c28b0a0c834ae9"
+
+[[files]]
+file = "xaero/world-map/New World (1)/null/cache_1/0_-3.xwmc.outdated"
+hash = "711ca1b400120cbd4c09913aba4f6a17ea883b26fec1b44d69a99bd30f98a176"
+
+[[files]]
+file = "xaero/world-map/New World (1)/null/cache_1/0_0.xwmc"
+hash = "f088f6e32e5eb0452808e46c1652a19c07cd1e389ba0d2b2aa6ef572e7dfce12"
+
+[[files]]
+file = "xaero/world-map/New World (1)/null/cache_1/1_-1.xwmc"
+hash = "c1dffab459ad721d689b4f916c77294b26d203645544369c20a2bce5f7ab500c"
+
+[[files]]
+file = "xaero/world-map/New World (1)/null/cache_1/1_-2.xwmc"
+hash = "28690e8efeb6acc295111ac3824880a3be9deb3d5e50f72233db5346a1448a35"
+
+[[files]]
+file = "xaero/world-map/New World (1)/null/cache_1/1_-3.xwmc"
+hash = "6e39874d3c0d50a24429ee00287fc84d11e5ee8dad8b7a14e79acc89cf0632a8"
+
+[[files]]
+file = "xaero/world-map/New World (1)/null/caves/-1/cache_1/-1_-1.xwmc.outdated"
+hash = "5461cd0339d5394204211715af95571c384046a2162bb1f4a93f18ebae32dedc"
+
+[[files]]
+file = "xaero/world-map/New World (1)/null/caves/-1/cache_1/-1_0.xwmc.outdated"
+hash = "9e188b8c5e119385b02dfca1a43c0850704507516b54365570c68308e6f01474"
+
+[[files]]
+file = "xaero/world-map/New World (1)/null/caves/-1/cache_1/0_-1.xwmc.outdated"
+hash = "6d0917ca9c1b3e04641755f024fe1a66feb99bb02593d5e633f6fb0880c3ba91"
+
+[[files]]
+file = "xaero/world-map/New World (1)/null/caves/-1/cache_1/0_0.xwmc.outdated"
+hash = "d6e86f37a3471ee62cdbf9f0d3c824d25838d140b741e63e55eb306102b9f5cd"
+
+[[files]]
+file = "xaero/world-map/New World (1)/null/caves/-2/cache_1/-1_-1.xwmc.outdated"
+hash = "fe1a91879ba6ed7b4a96650e6aed1e40b6eb8bfb350e3c515f3850573dba00d7"
+
+[[files]]
+file = "xaero/world-map/New World (1)/null/caves/-2/cache_1/-1_0.xwmc.outdated"
+hash = "8533865491192d531d5cc859be6a398c5b1b95ea42830ef09e409ed867548ecf"
+
+[[files]]
+file = "xaero/world-map/New World (1)/null/caves/-2/cache_1/0_-1.xwmc.outdated"
+hash = "f5997e6eb7a9da5a393d35d1f0cdd4a6e219c4b13544fb1379d453811a7c16c9"
+
+[[files]]
+file = "xaero/world-map/New World (1)/null/caves/-2/cache_1/0_0.xwmc.outdated"
+hash = "2e89f24a1b7e7bed269d440bee724bf69f4fa9f8ead90ce5ac1ec64ab53e340c"
+
+[[files]]
+file = "xaero/world-map/New World (1)/null/caves/-3/cache_1/-1_-1.xwmc.outdated"
+hash = "35b4314b6d40a2ae18026443d210a686e8f98a6da7e2df8c60ec42e6845d0014"
+
+[[files]]
+file = "xaero/world-map/New World (1)/null/caves/-3/cache_1/-1_0.xwmc.outdated"
+hash = "e69bf4e57e65717a50fd365a3e00cbac37157c9c9c2fb3de442e04d71df5c9c5"
+
+[[files]]
+file = "xaero/world-map/New World (1)/null/caves/-3/cache_1/0_-1.xwmc.outdated"
+hash = "4aa75c8adb1c1992d20fb6c82b9e55de3332b06eb77a1708de06ef0a031bf6f1"
+
+[[files]]
+file = "xaero/world-map/New World (1)/null/caves/-3/cache_1/0_0.xwmc.outdated"
+hash = "012d3103fdcf3753f1db8cb0fb4a40af32f232978255575902b67a7f57afc18e"
+
+[[files]]
+file = "xaero/world-map/New World (1)/null/caves/0/cache_1/-1_-1.xwmc.outdated"
+hash = "06e984ab5e4c25286bb5e31aea6c7a30b3225db9842973270bedff8a264608dd"
+
+[[files]]
+file = "xaero/world-map/New World (1)/null/caves/0/cache_1/-1_0.xwmc.outdated"
+hash = "3a494d15be550df083e56e0fcbbf4af7fe78d54ff207b95631b14730a0ca598d"
+
+[[files]]
+file = "xaero/world-map/New World (1)/null/caves/0/cache_1/0_-1.xwmc.outdated"
+hash = "7dfbf79ad6bcdf6de517658ab5e389f7eb8a15681ae190d201aaaa747fc16806"
+
+[[files]]
+file = "xaero/world-map/New World (1)/null/caves/0/cache_1/0_0.xwmc.outdated"
+hash = "814f9bb01d48fefd1563a4af5419358348a299f3aacffd2df0f4125947e0f2d7"
+
+[[files]]
+file = "xaero/world-map/New World (1)/null/caves/1/cache_1/-1_-1.xwmc.outdated"
+hash = "a92d21a2d471e85334b8165eb51470eeb5231f7bedd09a9598637356ad15c8bd"
+
+[[files]]
+file = "xaero/world-map/New World (1)/null/caves/1/cache_1/-1_0.xwmc.outdated"
+hash = "941147f0239faaacc573757782bbda19920226d7dbfed2f67443d1e2df71c52d"
+
+[[files]]
+file = "xaero/world-map/New World (1)/null/caves/1/cache_1/0_-1.xwmc.outdated"
+hash = "9b9910deaf4dd2bd5dc6726edee8d565e93c8ab06c8d7c2a95579ddf47360177"
+
+[[files]]
+file = "xaero/world-map/New World (1)/null/caves/1/cache_1/0_0.xwmc.outdated"
+hash = "4781538ce04214de6cdbf301595c775e502bc8ea2a550f3a5993b13aca0a0c05"
+
+[[files]]
+file = "xaero/world-map/New World (1)/null/caves/2/cache_1/-1_-1.xwmc.outdated"
+hash = "5c32a4ad3260bfc5a2fa14a6b8986519ae9ec95c70768f3f553ad1f07155e7ce"
+
+[[files]]
+file = "xaero/world-map/New World (1)/null/caves/2/cache_1/-1_0.xwmc.outdated"
+hash = "7cdd1493bae5c97d3a1c9b7cec923a8162fb6018c0e0c8600685b3f8b82a9232"
+
+[[files]]
+file = "xaero/world-map/New World (1)/null/caves/2/cache_1/0_-1.xwmc.outdated"
+hash = "1f0b4c34ad904b1199f7e3d3e22bed84fb65499b72e1452fddd2fbb47c15cc9b"
+
+[[files]]
+file = "xaero/world-map/New World (1)/null/caves/2/cache_1/0_0.xwmc.outdated"
+hash = "cbff5386a73705f35831f2a9ae2e6a4536abe7c36f5e959164b425a33acab49a"
+
+[[files]]
+file = "xaero/world-map/New World (1)/null/caves/3/cache_1/-1_-1.xwmc.outdated"
+hash = "e973b8602013b2833c4a1f72ed2d512793b3fe2bbbdbfebbe829dcc89eff063b"
+
+[[files]]
+file = "xaero/world-map/New World (1)/null/caves/3/cache_1/0_-1.xwmc.outdated"
+hash = "5c888be91ecfbc64f2950ba076ddc129b7ac3b4ecc926f243fd4d3acc6bf0f27"
+
+[[files]]
+file = "xaero/world-map/New World (1)/null/caves/4/cache_1/-1_-1.xwmc.outdated"
+hash = "4571e77728cb74620f20746232269aef0c92028ab8650d470a64df3c29dd0982"
+
+[[files]]
+file = "xaero/world-map/New World (1)/null/caves/4/cache_1/0_-1.xwmc.outdated"
+hash = "fd09aa81e7d2d6512b9b1809a6a8babb0f90f9e946571f89a41380bfa27602de"
+
+[[files]]
+file = "xaero/world-map/New World (1)/null/dimension_config.txt"
+hash = "ba583361beeea8e14375f9f82abce882f3e0fae27497c2ff449121938087c41a"
+
+[[files]]
+file = "xaero/world-map/New World (1)/server_config.txt"
+hash = "bd07cf5e7e8b15ea02b47a091c02971f44a6b3c1eac2ae9d8841715bae3f7671"
 
 [[files]]
 file = "xaero/world-map/New World/null/cache_1/-1_-1.xwmc.outdated"

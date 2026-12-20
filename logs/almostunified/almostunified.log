@@ -1,0 +1,32 @@
+[22:23:31.461] [INFO]: Loading config 'startup.json'.
+[22:23:41.011] [INFO]: Loaded plugins: almostunified:common, almostunified:neoforge
+[22:24:18.053] [WARN]: Reload detected. Reconstructing runtime.
+[22:24:18.053] [INFO]: Loading config 'debug.json'.
+[22:24:18.056] [INFO]: Loading config 'placeholders.json'.
+[22:24:18.058] [INFO]: Loading config 'tags.json'.
+[22:24:18.136] [INFO]: Loading config 'duplicates.json'.
+[22:24:18.140] [INFO]: Recipe count: 9348
+[22:24:18.165] [INFO]: 8351 out of 9348 recipes were loaded for unification.
+[22:24:18.267] [INFO]: Recipe count afterwards: 9334 (done in 127.4 ms)
+[22:24:19.054] [ERROR]: The following recipes were unified and threw exceptions when being loaded: [railways:sequenced_assembly/track_phantom]
+[22:24:19.059] [WARN]: Try to add them to the ignore list and if the problem is gone, report it to the Almost Unified developers.
+[22:27:20.187] [WARN]: Reload detected. Reconstructing runtime.
+[22:27:20.187] [INFO]: Loading config 'debug.json'.
+[22:27:20.188] [INFO]: Loading config 'placeholders.json'.
+[22:27:20.189] [INFO]: Loading config 'tags.json'.
+[22:27:20.341] [INFO]: Loading config 'duplicates.json'.
+[22:27:20.342] [INFO]: Recipe count: 9348
+[22:27:20.375] [INFO]: 8351 out of 9348 recipes were loaded for unification.
+[22:27:20.483] [INFO]: Recipe count afterwards: 9334 (done in 141.4 ms)
+[22:27:21.180] [ERROR]: The following recipes were unified and threw exceptions when being loaded: [railways:sequenced_assembly/track_phantom]
+[22:27:21.180] [WARN]: Try to add them to the ignore list and if the problem is gone, report it to the Almost Unified developers.
+[22:30:45.403] [WARN]: Reload detected. Reconstructing runtime.
+[22:30:45.404] [INFO]: Loading config 'debug.json'.
+[22:30:45.404] [INFO]: Loading config 'placeholders.json'.
+[22:30:45.405] [INFO]: Loading config 'tags.json'.
+[22:30:45.578] [INFO]: Loading config 'duplicates.json'.
+[22:30:45.578] [INFO]: Recipe count: 9348
+[22:30:45.602] [INFO]: 8351 out of 9348 recipes were loaded for unification.
+[22:30:45.683] [INFO]: Recipe count afterwards: 9334 (done in 105.0 ms)
+[22:30:46.295] [ERROR]: The following recipes were unified and threw exceptions when being loaded: [railways:sequenced_assembly/track_phantom]
+[22:30:46.295] [WARN]: Try to add them to the ignore list and if the problem is gone, report it to the Almost Unified developers.
