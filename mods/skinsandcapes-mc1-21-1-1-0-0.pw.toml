@@ -1,0 +1,12 @@
+name = "SkinsAndCapes"
+filename = "skinsandcapes-mc1.21.1-1.0.0.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "61feaa7420977b400c7fb29ffbdd0a9240cbd777"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+project-id = 1595556
+file-id = 8358059

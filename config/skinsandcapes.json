@@ -1,0 +1,29 @@
+{
+  "enableSkin": true,
+  "enableCape": true,
+  "enableAnimation": true,
+  "loadlist": [
+    {
+      "name": "wcsmp-yingid-cosmetics",
+      "type": "api",
+      "priority": 100,
+      "url": "http://168.119.83.90:25598/api/v1/cosmetics/players/{uuid_dashed}",
+      "format": "json",
+      "json": {
+        "skin": "skin.url",
+        "cape": "cape.url"
+      }
+    },
+    {
+      "name": "wcsmp-yingid-cosmetics-by-name",
+      "type": "api",
+      "priority": 90,
+      "url": "http://168.119.83.90:25598/api/v1/cosmetics/players/by-name/{nickname}",
+      "format": "json",
+      "json": {
+        "skin": "skin.url",
+        "cape": "cape.url"
+      }
+    }
+  ]
+}

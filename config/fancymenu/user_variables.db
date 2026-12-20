@@ -1,0 +1,14 @@
+type = user_variables
+
+variable {
+  name = voting1
+  value = https://www.createmodservers.com/server/we-create-smp-2bf89454
+  reset_on_launch = false
+}
+
+variable {
+  name = latest
+  value = true
+  reset_on_launch = false
+}
+

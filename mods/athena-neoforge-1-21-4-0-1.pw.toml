@@ -1,0 +1,12 @@
+name = "Athena"
+filename = "athena-neoforge-1.21-4.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "36b80d2340718b22432e2761142cb4bdb2629a42"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+project-id = 841890
+file-id = 5629395

@@ -1,0 +1,13 @@
+name = "We Create SMP"
+author = "YingStudio"
+version = "1.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "c39dbb9ceb4adc560bf61dccd77c598e3b1ee895451b1beec9bd510918d01792"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.227"

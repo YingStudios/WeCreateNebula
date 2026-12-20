@@ -1,0 +1,12 @@
+name = "Connectivity"
+filename = "connectivity-1.21.1-7.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "08ea51545b3d7cfafd462ec1818a4547e900cbc0"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+project-id = 470193
+file-id = 6229173

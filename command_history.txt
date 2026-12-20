@@ -1,0 +1,4 @@
+/data get entity @s
+/fmlayout wcmenu_layout
+/fmlayout wcmenu_layout true
+/openguiscreen wcmenu

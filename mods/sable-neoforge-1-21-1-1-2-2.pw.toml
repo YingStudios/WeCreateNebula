@@ -1,0 +1,12 @@
+name = "Sable"
+filename = "sable-neoforge-1.21.1-1.2.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c5ecd3fcf60a31d84112c708abe29e341b2d1b73"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+project-id = 1312371
+file-id = 8007005

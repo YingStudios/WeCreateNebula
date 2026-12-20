@@ -1,0 +1,12 @@
+name = "Create: Winery"
+filename = "create_winery-2.0.1-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0baa851a6baf83e4a7b692146986537678c6291b"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+project-id = 1161283
+file-id = 7524960
