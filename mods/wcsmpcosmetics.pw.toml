@@ -1,14 +1,14 @@
 name = "WCSMP Companions"
-filename = "wcsmpcompanions-0.2.2.jar"
+filename = "wcsmpcompanions-0.2.3.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "5fdbc84ba63f6e88fa95ab067e8c2aa2c30d919a"
+hash = "0659d8f57c65e270fb5e5b263f8e7e97658866de"
 mode = "url"
-url = "https://github.com/yangkerrrr/WCSMPCompanions/releases/download/v0.2.2/wcsmpcompanions-0.2.2.jar"
+url = "https://github.com/yangkerrrr/WCSMPCompanions/releases/download/v0.2.3/wcsmpcompanions-0.2.3.jar"
 
 [update.github]
 project = "yangkerrrr/WCSMPCompanions"
-tag = "v0.2.2"
-asset = "wcsmpcompanions-0.2.2.jar"
+tag = "v0.2.3"
+asset = "wcsmpcompanions-0.2.3.jar"
