@@ -1,0 +1,8 @@
+name = "BrassUI (Essential-compatible)"
+filename = "brassui-2.17.1-mc1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/YingStudios/WeCreateNebula/packwiz/mods/brassui-2.17.1-mc1.21.1.jar"
+hash-format = "sha256"
+hash = "1d55275652bee0069bebb4f377f4052174c1ce126078861c4c395f06acad2a67"
