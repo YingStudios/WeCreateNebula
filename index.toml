@@ -2128,11 +2128,6 @@ hash = "2402dd55ea9a386f5e3ed8ffe5dbe7e01d167ee6bbdf5333cbc057278db6c47e"
 metafile = true
 
 [[files]]
-file = "mods/reeses-sodium-options-neoforge-1-8-3-mc1-21-4.pw.toml"
-hash = "f158f62fe4776b51c9e70ca4dc822ab0719ec22e9118f557a6e045ffd828785d"
-metafile = true
-
-[[files]]
 file = "mods/reliable-recipes-neoforge-1-21-1-1-6-2.pw.toml"
 hash = "c721a52265c688eeb2edb16612e341c84290fee7bed6d8c8f8c9c23fb7b18db6"
 metafile = true
@@ -2194,10 +2189,6 @@ metafile = true
 [[files]]
 file = "mods/sodiumdynamiclights-neoforge-1.0.10-1.21.1.jar"
 hash = "d78002d50865db928fbf2c17c716ffcbbd6d33bff88aa1f0f3a04152a2665e25"
-
-[[files]]
-file = "mods/sodiumoptionsapi-neoforge-1.0.10-1.21.1.jar"
-hash = "a6b9114615e2fff97e1a99fbf9fae17b87baacb26b69dde2f423867b5932bc02"
 
 [[files]]
 file = "mods/sophisticatedcore-1-21-1-1-4-42-1892.pw.toml"
