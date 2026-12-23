@@ -1747,12 +1747,13 @@ hash = "b45a12b8c1e3484e13bf6a616355e5678ddd8371bc335509f7886f47b379514c"
 metafile = true
 
 [[files]]
-file = "mods/create-aeronautics-bundled-1.21.1-1.2.1.jar"
-hash = "5a8c6d168ec1b47ecee7f2e83a93accbca71544d2b14ca1ca1b1271855f26248"
+file = "mods/create-aeronautics.pw.toml"
+hash = "40d511ad49b65221bab3233c7973ccdd5275ee7298ac715201a5f6fe1ef1cadd"
+metafile = true
 
 [[files]]
-file = "mods/create-central-kitchen-2-3-0.pw.toml"
-hash = "688ef962b4ca3a90e40126b08d4fb1a6cf1d1e25a46382551e64fdd6499ba5d1"
+file = "mods/create-central-kitchen.pw.toml"
+hash = "7150589a8b8905689cc02482b2affca5eb0ed589dfbe429fc4b63eb7e18f0b07"
 metafile = true
 
 [[files]]
@@ -1761,8 +1762,8 @@ hash = "e6971896d791b4bc9353a704c5fd7f6d3fbda6e793d806b43f35e7fa3173a522"
 metafile = true
 
 [[files]]
-file = "mods/create-dragons-plus-1-8-7.pw.toml"
-hash = "e109c0048e528f4b1b55d7d864af16c1807af224581a5fcaa622a82f9693da38"
+file = "mods/create-dragons-plus.pw.toml"
+hash = "2d282f542c688096465115c8fb9960355f326c6572dc55338de5ad5892e762f4"
 metafile = true
 
 [[files]]
@@ -1781,8 +1782,8 @@ hash = "c1bd3d0e6437c545310f9bb1afa4fe2a5db776e10a2aca55c3b0b48f620fde44"
 metafile = true
 
 [[files]]
-file = "mods/create-integrated-farming-1-2-1.pw.toml"
-hash = "bc568395b5e4a420cef3f8258f75519fb5dd9f2c7b90c810c80e0ee480250217"
+file = "mods/create-integrated-farming.pw.toml"
+hash = "f7906cc398d42e7336f8a34c17b6eb63e8731de213c3f0a50c124f6a47ac4c74"
 metafile = true
 
 [[files]]
@@ -1933,8 +1934,8 @@ hash = "ee7816bb0dbd0370f46c1039a3fd4f6a0f7a4a89440d6989078025a4b81f1c7e"
 metafile = true
 
 [[files]]
-file = "mods/farmersdelight-1-21-1-1-2-9.pw.toml"
-hash = "c87a23ff11e558cd6bc9c32662315dede7bae1a594823e77fb48c7923f04a236"
+file = "mods/farmers-delight.pw.toml"
+hash = "aadc2c29c05d3e81510f3354d9e35195080ad06a908686a67c4c4cd9466d8758"
 metafile = true
 
 [[files]]
@@ -1948,8 +1949,8 @@ hash = "8c4bdbab4e0e6b7e715acbb30c52bf4922d4f2909e3c165b4742775813f6f87e"
 metafile = true
 
 [[files]]
-file = "mods/forgified-fabric-api-0-116-7-2-2-4-1-21-1.pw.toml"
-hash = "81f737deae64e694423659b3f6a50b50670b31c0e04fcc46ead010e3e7c822a8"
+file = "mods/forgified-fabric-api.pw.toml"
+hash = "112470f70f935492451ec18df47ddd2916dad214e9df821ea210a780be4ffd53"
 metafile = true
 
 [[files]]
@@ -2073,8 +2074,8 @@ hash = "46918b7029849fda954924d19774a6666153a4952b917cd705c8463ca13a7e96"
 metafile = true
 
 [[files]]
-file = "mods/moonlight-1-21-2-29-20-neoforge.pw.toml"
-hash = "f24f1a50f4d043cc369cc6db3aa893833d5f76f49108b38af3a2dca371429622"
+file = "mods/moonlight.pw.toml"
+hash = "e1af12375bf1bb02b97a1e96b46562add32bf0d7055c40481e7f0cf83f4af144"
 metafile = true
 
 [[files]]
@@ -2103,13 +2104,18 @@ hash = "20c734603e67be7e2bc179243b6bb59c754ffecfb1e4ba7484d08f2830a31947"
 metafile = true
 
 [[files]]
-file = "mods/platform-neoforge-1-21-1-1-2-10-2.pw.toml"
-hash = "0a6568b1dc6cb14d5446be8d6ae1228c4f8dba4b9706d09c7de6e4bd83d26465"
+file = "mods/platform.pw.toml"
+hash = "f594611edb6f5157137a5e4994763880ceef6723146bfcd134da6ca5e2538e22"
 metafile = true
 
 [[files]]
 file = "mods/polymorph-neoforge-1-0-10-1-21-1.pw.toml"
 hash = "cee5d170cbb54af007b3ebc691c4efeb271022504f71f040faf59fc5c1fc8ddd"
+metafile = true
+
+[[files]]
+file = "mods/powergrid.pw.toml"
+hash = "4f25917363ece14478ffeafad0fea07a78a87167a1c49ec33013ad8b4c2d8e90"
 metafile = true
 
 [[files]]
@@ -2128,6 +2134,11 @@ hash = "2402dd55ea9a386f5e3ed8ffe5dbe7e01d167ee6bbdf5333cbc057278db6c47e"
 metafile = true
 
 [[files]]
+file = "mods/reeses-sodium-options.pw.toml"
+hash = "189a698b3f79377ae211e084fbcd5f43b782fd657fc79c731226a5a6d5f1ff88"
+metafile = true
+
+[[files]]
 file = "mods/reliable-recipes-neoforge-1-21-1-1-6-2.pw.toml"
 hash = "c721a52265c688eeb2edb16612e341c84290fee7bed6d8c8f8c9c23fb7b18db6"
 metafile = true
@@ -2143,8 +2154,8 @@ hash = "f98d4289ecdad6ffe8d007d8a5c18664015c33fda2caefb6535915a84a7a745f"
 metafile = true
 
 [[files]]
-file = "mods/sable-neoforge-1-21-1-1-2-2.pw.toml"
-hash = "5b128e0c8d7d2469d265fe990e157e07e24fe24f02493d78cceb2578a6f0a36c"
+file = "mods/sable.pw.toml"
+hash = "3cd780c81fc6b8a50760dc7966cec21bb455293b9fa2c05b44bcc5d6d6656379"
 metafile = true
 
 [[files]]
@@ -2182,8 +2193,8 @@ hash = "e7ba39366ed58e7c2d29a1e291e4b2ea28779d35d1773e5abfd4ed51659218d3"
 metafile = true
 
 [[files]]
-file = "mods/sodium-neoforge-0-6-13-mc1-21-1.pw.toml"
-hash = "808b2e60c68b284fc151c7b48d193a249e086cca9fa75841298ec1d49088c13d"
+file = "mods/sodium.pw.toml"
+hash = "9d95ee59c549d8e57e1f344f00088a51d5f67ed1e17606a9be3270b106a1f014"
 metafile = true
 
 [[files]]
@@ -2226,8 +2237,8 @@ hash = "faadb29b56d4870009bb3a9545a53d08810c47c2e0af0bc245e7b41abb76e188"
 metafile = true
 
 [[files]]
-file = "mods/supplementaries-1-21-3-2-0-beta-neoforge.pw.toml"
-hash = "594539d1ee15dbb986611a7ad5c8c5692111b8a53047e30c48bca5731a5917e3"
+file = "mods/supplementaries.pw.toml"
+hash = "9bbccdea3999e80195ade296a8228850f029aee3e1d78d888142398a53348753"
 metafile = true
 
 [[files]]
@@ -2246,8 +2257,8 @@ hash = "4acc90e819796481a729bc7b87064fc21a03e2b73930fe09d91198d006aa1198"
 metafile = true
 
 [[files]]
-file = "mods/vanillabackport-neoforge-1-21-1-1-1-4-1.pw.toml"
-hash = "ca879f2af83bbc10b1e0a1213299d0d6e7137ebb6265dd190db37ad4bc68d639"
+file = "mods/vanilla-backport.pw.toml"
+hash = "d086cd524f6f4ece7440d4d91637a0706f4f31e34c49a007b8c6f2aff54b0243"
 metafile = true
 
 [[files]]
