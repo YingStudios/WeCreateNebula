@@ -1,12 +1,12 @@
 name = "We Create SMP"
 author = "YingStudio"
-version = "v1.1.5"
+version = "v1.1.6"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "e2f7d177780879d645062c1398fb9bc827be48c65b74db5df7fadac39ec1154f"
+hash = "52c6d7472635a1b0b5a7b52b8de47068e81ceddfd9ff4fe2f87497c24e4f746b"
 
 [versions]
 minecraft = "1.21.1"

@@ -1,0 +1,8 @@
+name = "BrassUI (Dedicated server)"
+filename = "brassui-server-2.17.1-mc1.21.1.jar"
+side = "server"
+
+[download]
+url = "https://maven.opnsoc.org/releases/net/swzo/brass/brassui/2.17.1-mc1.21.1/brassui-2.17.1-mc1.21.1.jar"
+hash-format = "sha256"
+hash = "9ab422d62a90087c5596aee020dab48809e0e79144b700b701c1fd52d9138de5"

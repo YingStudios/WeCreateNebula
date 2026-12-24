@@ -1563,6 +1563,11 @@ hash = "d497dd32018f75e359dddcc86353561aeb8c463c2c3c445e5291e7c27a275d5b"
 metafile = true
 
 [[files]]
+file = "mods/brassui-server.pw.toml"
+hash = "ae297624361d27fa7e329f1bf916dfda27ab0f8bff3af269cb926cb198e2ddb1"
+metafile = true
+
+[[files]]
 file = "mods/brassui.pw.toml"
 hash = "284baab7b6617f0cbf7cc8370226d5daffbdcf8c390ec458852bb64b9e0d981f"
 metafile = true
@@ -1891,7 +1896,7 @@ metafile = true
 
 [[files]]
 file = "mods/geckolib-neoforge-1-21-1-4-9-6.pw.toml"
-hash = "b79d334c6c8c0710e2ba287881e0adb47090f382484d1423823dcd54646d540e"
+hash = "6f993f3de6cccef9c19903d664a7aa0a67b2c271e9d74be408f302cdec666a76"
 metafile = true
 
 [[files]]
@@ -2207,8 +2212,8 @@ hash = "2c115fb39497f2590964b62abf1cc5ddc998658aa352051d025968c7bd766070"
 metafile = true
 
 [[files]]
-file = "mods/wecreatecore-0.1.0-alpha.2.jar"
-hash = "94d3519d376b56e020e2fe1c3fb78111b31991538fd9abbae98bf41f83b1af0a"
+file = "mods/wecreatecore-0.1.0-alpha.4.jar"
+hash = "664fa5ab62501758547e894b8db287d067b6324758367d7290d6ad1adf56fe55"
 
 [[files]]
 file = "mods/worldedit-mod-7-3-8.pw.toml"
