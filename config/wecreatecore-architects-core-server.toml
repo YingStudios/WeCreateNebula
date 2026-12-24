@@ -1,0 +1,15 @@
+[architectsCore]
+	#Enable the claim-bound Architect's Core field. Missing claim/rotation integrations always disable it.
+	enabled = true
+	#Three-dimensional field radius in blocks; only inside the same legitimate claim.
+	# Default: 24
+	# Range: 4 ~ 64
+	radius = 24
+	#Additional block interaction reach, never entity/combat reach.
+	# Default: 4.0
+	# Range: 0.0 ~ 8.0
+	extraBlockReach = 4.0
+	#Minimum absolute Create shaft RPM (must be facing the core, networked and not overstressed).
+	# Default: 16.0
+	# Range: 1.0 ~ 256.0
+	minimumRpm = 16.0

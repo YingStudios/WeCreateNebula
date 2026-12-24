@@ -1,0 +1,7 @@
+[opac]
+	#Require questing players to be inside their OPAC claim for claim-bound objectives.
+	restrictClaims = false
+	#Share quest visibility and team objectives with the player's OPAC team when available.
+	shareQuestProgressWithTeam = false
+	#Keep ordinary personal quest progress available if OPAC is not installed.
+	allowWhenOpacMissing = true

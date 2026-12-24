@@ -34,7 +34,7 @@ layout_action_executable_blocks {
 
 element {
   button_element_executable_block_identifier = ddcafc98-5eb0-43c9-bbb4-bb0699c52af2-1750511875585
-  [executable_action_instance:3def3817-a3df-4b18-80a8-78c0bda177f3-1750511922925][action_type:openlink] = https://discord.gg/WhK7asG4uE
+  [executable_action_instance:3def3817-a3df-4b18-80a8-78c0bda177f3-1750511922925][action_type:openlink] = https://discord.gg/qjSvQxJWXR
   [executable_block:ddcafc98-5eb0-43c9-bbb4-bb0699c52af2-1750511875585][type:generic] = [executables:3def3817-a3df-4b18-80a8-78c0bda177f3-1750511922925;]
   restartbackgroundanimations = true
   nine_slice_custom_background = false

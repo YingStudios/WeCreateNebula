@@ -227,7 +227,7 @@ element {
 
 element {
   button_element_executable_block_identifier = dee5ec7d-6a05-43dc-8e02-00de61f90059-1750428043330
-  [executable_action_instance:1bb4501e-7e90-46c2-80c5-a3b9859c5951-1750428566113][action_type:openlink] = https://discord.gg/WhK7asG4uE
+  [executable_action_instance:1bb4501e-7e90-46c2-80c5-a3b9859c5951-1750428566113][action_type:openlink] = https://discord.gg/qjSvQxJWXR
   [executable_block:dee5ec7d-6a05-43dc-8e02-00de61f90059-1750428043330][type:generic] = [executables:1bb4501e-7e90-46c2-80c5-a3b9859c5951-1750428566113;]
   backgroundnormal = [source:local]/config/fancymenu/assets/soliduibar.png
   backgroundhovered = [source:local]/config/fancymenu/assets/soliduibar_2.png
