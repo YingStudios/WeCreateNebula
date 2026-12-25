@@ -358,14 +358,14 @@ element {
 
 element {
   button_element_executable_block_identifier = 185a4cf9-4ee8-4e69-a05c-3af5b49d95cc-1752693460103
-  [executable_action_instance:636f397c-12fd-4e06-90be-47db8f208b1b-1752693734725][action_type:openlink] = https://www.curseforge.com/minecraft/modpacks/we-create-smp/install/6734071
+  [executable_action_instance:636f397c-12fd-4e06-90be-47db8f208b1b-1752693734725][action_type:openlink] = https://wecreate.yingnetwork.dpdns.org/
   [executable_block:185a4cf9-4ee8-4e69-a05c-3af5b49d95cc-1752693460103][type:generic] = [executables:636f397c-12fd-4e06-90be-47db8f208b1b-1752693734725;]
   restartbackgroundanimations = true
   nine_slice_custom_background = false
   nine_slice_border_x = 5
   nine_slice_border_y = 5
-  hoverlabel = CLICK TO UPDATE
-  label = WARNING : OUTDATED CLIENT
+  hoverlabel = CHECK IN LAUNCHER
+  label = PACK VERSION CHECK
   navigatable = true
   widget_active_state_requirement_container_identifier = 5aac73b5-e720-4a4b-81dc-5e4241dbd556-1752693460103
   [loading_requirement_container_meta:5aac73b5-e720-4a4b-81dc-5e4241dbd556-1752693460103] = [groups:][instances:]
@@ -520,7 +520,7 @@ element {
 
 element {
   interactable = true
-  source = Outdated Modpack! Please update!
+  source = Check pack version in launcher.
   source_mode = direct
   shadow = true
   scale = 1.0
@@ -851,7 +851,7 @@ element {
   nine_slice_custom_background = false
   nine_slice_border_x = 5
   nine_slice_border_y = 5
-  label = {"placeholder":"webtext","values":{"link":"https://yangkerrrr.github.io/WCchangelog/version.txt"}}
+  label = Installed {"placeholder":"randomtext","values":{"path":"config\fancymenu\assets\version.txt","interval":"10"}}
   navigatable = true
   widget_active_state_requirement_container_identifier = 1af08489-bb63-4f1f-90ac-12aed6fee97d-1776554067578
   [loading_requirement_container_meta:1af08489-bb63-4f1f-90ac-12aed6fee97d-1776554067578] = [groups:][instances:]

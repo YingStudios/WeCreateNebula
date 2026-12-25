@@ -530,7 +530,7 @@ hash = "47b858a5f9a6050cc537dd9c5af35650903dbf66026f96fa699a939b9bd131f6"
 
 [[files]]
 file = "config/fancymenu/assets/version.txt"
-hash = "0351e58a8e1677f197d37d18444f1efc625c737269da566f74642fa91780cbc7"
+hash = "57cf56353d0189342230608dc5b9475eef62329d994434c5a132936ccc9b3590"
 
 [[files]]
 file = "config/fancymenu/assets/vote.png"
@@ -614,7 +614,7 @@ hash = "84cdd37f5ffb8d15560804b8956b25c46b38622bb953e048fec9db04fcb4385e"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
-hash = "82068d1d945a0a941e0416384ebf121a2ec1cdc97e21ccb46042e3a8071f9b80"
+hash = "0961680785fd27a6c8b3c13cf92f1f935ad822bef81563055eacf1e8149c38f2"
 
 [[files]]
 file = "config/fancymenu/customization/wcdebug_layout.txt"
