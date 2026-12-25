@@ -530,7 +530,7 @@ hash = "47b858a5f9a6050cc537dd9c5af35650903dbf66026f96fa699a939b9bd131f6"
 
 [[files]]
 file = "config/fancymenu/assets/version.txt"
-hash = "57cf56353d0189342230608dc5b9475eef62329d994434c5a132936ccc9b3590"
+hash = "08da3e54b13d91590697e75ba93f4792d54966d57012e7cd2f4d7b7ccfa0c59a"
 
 [[files]]
 file = "config/fancymenu/assets/vote.png"
@@ -2209,7 +2209,7 @@ metafile = true
 
 [[files]]
 file = "mods/wecreatecore-0.1.0-alpha.4.jar"
-hash = "28535325bcd1fe700bf199aa25e5f6bd561041515945d8bfc976cb16832719f2"
+hash = "ad5839c833c7e453fd7ea6f2bdcbf1fc0def1b0327996000fd3ea5a4dc799f51"
 
 [[files]]
 file = "mods/worldedit-mod-7-3-8.pw.toml"
