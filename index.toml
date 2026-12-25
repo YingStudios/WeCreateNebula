@@ -2213,7 +2213,7 @@ metafile = true
 
 [[files]]
 file = "mods/wecreatecore-0.1.0-alpha.4.jar"
-hash = "664fa5ab62501758547e894b8db287d067b6324758367d7290d6ad1adf56fe55"
+hash = "28535325bcd1fe700bf199aa25e5f6bd561041515945d8bfc976cb16832719f2"
 
 [[files]]
 file = "mods/worldedit-mod-7-3-8.pw.toml"
