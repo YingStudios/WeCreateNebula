@@ -2199,8 +2199,8 @@ hash = "d9605aff2e9a44b0caefd83c9058688867b67cfe8b8143d6c0a44eeb0f130905"
 metafile = true
 
 [[files]]
-file = "mods/wcsmpcompanions-0.2.7.jar"
-hash = "5c3891bff58dd3490297cb31ec06107ebe19680e249d6d0f47e1197906c7e542"
+file = "mods/wcsmpcompanions-0.2.8.jar"
+hash = "6fcd5c848c62950fba93c27547e41ceac4a32952e2a6cce83c8629afdbf50331"
 
 [[files]]
 file = "mods/we-create-core-1-0-0-neoforge-1-21-1.pw.toml"
