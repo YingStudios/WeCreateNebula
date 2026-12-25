@@ -1,9 +1,0 @@
-/data get entity @s
-/fmlayout wcmenu_layout
-/fmlayout wcmenu_layout true
-/openguiscreen wcmenu
-/coshat
-/gmask
-/give yangk minecraft:carrot_on_a_stick[minecraft:custom_model_data=9510001]
-/give yangk minecraft:carrot_on_a_stick[minecraft:custom_model_data=9510002]
-/give yangk minecraft:carrot_on_a_stick[minecraft:custom_model_data=9510003]
