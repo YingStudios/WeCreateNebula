@@ -689,10 +689,6 @@ file = "config/fancymenu/ui_themes/light.json"
 hash = "3fcfc5f9957fbb86aea846c9ad49a24f47ca709c523c4018b584668e38b72f41"
 
 [[files]]
-file = "config/fancymenu/user_variables.db"
-hash = "40a6ccb8e24d68bd70cc31126b59939f7dc31bb813596b8d3dab40c2c7848bd6"
-
-[[files]]
 file = "config/farmersdelight-client.toml"
 hash = "a8cdc0376674d522d92d977cac5800d00c6f70ea62ea83dea59595fb232b8e3e"
 
@@ -2288,10 +2284,6 @@ hash = "8442ec9b0a9a0bc57ab9e197b78aea6941825ad2abdce8f0bb4e1aa9a6cfcb1f"
 file = "resourcepacks/create-ftbquests.pw.toml"
 hash = "0e0a88ba8e3fd95c7099dd95e5cfbc8cd9ca3c005e26a77643cf3bbbdaf4e8e4"
 metafile = true
-
-[[files]]
-file = "servers.dat"
-hash = "2342b9416ea7fe10c309df09b1dbd211216810ad266fa1c040e0e7b5d9fa6f20"
 
 [[files]]
 file = "wad.cpmproject"
